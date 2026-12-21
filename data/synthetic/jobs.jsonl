@@ -1,0 +1,60 @@
+{"job_id":"J001","title":"Senior Full Stack Developer","required_skills":["node.js ","js ","React"],"preferred_skills":["Docker ","Amazon Web Services","GitHub"],"created_at":"2026-01-17T15:37:01Z"}
+{"job_id":"J002","title":"Data Analyst","required_skills":["excel","postgres","Python3"],"preferred_skills":["pandas","Power BI"],"created_at":"2026-05-21T14:57:18Z"}
+{"job_id":"J003","title":"ML Engineer","required_skills":["ML","Docker ","Torch"],"preferred_skills":["TF","fastapi"],"created_at":"2026-01-30T01:00:20Z"}
+{"job_id":"J004","title":"Junior Systems Engineer","required_skills":["linux","c++"],"preferred_skills":["python"],"created_at":"2026-04-28T04:23:44Z"}
+{"job_id":"J005","title":"Junior Java Developer","required_skills":["git ","sql","java"],"preferred_skills":["linux"],"created_at":"2026-03-10T01:31:53Z"}
+{"job_id":"J006","title":"Senior Systems Engineer","required_skills":["Linux","cpp"],"preferred_skills":["Docker ","Python3"],"created_at":"2026-03-21T08:25:54Z"}
+{"job_id":"J007","title":"Junior Data Scientist","required_skills":["py","pandas","MySQL"],"preferred_skills":["Scikit Learn","Deep Learning","NLP"],"created_at":"2026-03-24T17:38:15Z"}
+{"job_id":"J008","title":"Systems Engineer","required_skills":["git ","Ubuntu","c++"],"preferred_skills":["docker","python"],"created_at":"2026-03-13T21:19:02Z"}
+{"job_id":"J009","title":"Senior Java Developer","required_skills":["postgres","git","java"],"preferred_skills":["Docker ","REST","Linux"],"created_at":"2026-02-11T15:26:50Z"}
+{"job_id":"J010","title":"Java Developer","required_skills":["Git","Java","MySQL"],"preferred_skills":["Ubuntu","rest api"],"created_at":"2026-01-18T02:45:55Z"}
+{"job_id":"J011","title":"Frontend Developer","required_skills":["React.js","js "],"preferred_skills":["TypeScript","NodeJS","rest api"],"created_at":"2026-03-27T05:45:28Z"}
+{"job_id":"J012","title":"Junior Backend Engineer","required_skills":["sql","py","REST API","git"],"preferred_skills":["Django"],"created_at":"2026-02-23T13:57:32Z"}
+{"job_id":"J013","title":"NLP Engineer","required_skills":["nlp","python ","deep learning"],"preferred_skills":["Docker ","Torch","fastapi"],"created_at":"2026-03-09T11:21:04Z"}
+{"job_id":"J014","title":"Junior Data Scientist","required_skills":["PostgreSQL","Machine Learning","Python3"],"preferred_skills":["scikit-learn","deep learning"],"created_at":"2026-02-27T03:18:46Z"}
+{"job_id":"J015","title":"Junior ML Engineer","required_skills":["Torch","Docker","machine learning ","Python"],"preferred_skills":["K8S","FastAPI","aws","TF"],"created_at":"2026-02-12T19:03:21Z"}
+{"job_id":"J016","title":"Data Analyst","required_skills":["Excel","MySQL","py"],"preferred_skills":["powerbi"],"created_at":"2026-03-08T09:48:08Z"}
+{"job_id":"J017","title":"Senior Frontend Developer","required_skills":["ReactJS","git"],"preferred_skills":["Typescript","NodeJS"],"created_at":"2026-02-15T14:31:59Z"}
+{"job_id":"J018","title":"Data Analyst","required_skills":["sql","Python"],"preferred_skills":["Power BI"],"created_at":"2026-01-16T05:46:42Z"}
+{"job_id":"J019","title":"Senior DevOps Engineer","required_skills":["linux","Docker","K8S"],"preferred_skills":["git ","python"],"created_at":"2026-05-26T16:02:33Z"}
+{"job_id":"J020","title":"Junior Systems Engineer","required_skills":["git ","Ubuntu"],"preferred_skills":["python","docker"],"created_at":"2026-01-24T08:57:22Z"}
+{"job_id":"J021","title":"Java Developer","required_skills":["GitHub","java","PostgreSQL"],"preferred_skills":["RESTful APIs","Docker","Ubuntu"],"created_at":"2026-02-21T00:57:55Z"}
+{"job_id":"J022","title":"Data Analyst","required_skills":["PYTHON","Excel","MySQL"],"preferred_skills":["powerbi"],"created_at":"2026-05-27T01:29:10Z"}
+{"job_id":"J023","title":"ML Engineer","required_skills":["pytorch","ML","Python3","docker"],"preferred_skills":["tensorflow","AWS"],"created_at":"2026-01-29T07:40:51Z"}
+{"job_id":"J024","title":"Full Stack Developer","required_skills":["nodejs","Sql","React"],"preferred_skills":["aws","Docker"],"created_at":"2026-05-15T02:09:52Z"}
+{"job_id":"J025","title":"Junior Full Stack Developer","required_skills":["React.js","nodejs","JavaScript"],"preferred_skills":["aws","Docker","GitHub","typescript"],"created_at":"2026-04-23T00:20:00Z"}
+{"job_id":"J026","title":"Senior Systems Engineer","required_skills":["Linux","git "],"preferred_skills":["Docker ","python "],"created_at":"2026-04-01T01:14:28Z"}
+{"job_id":"J027","title":"Junior Full Stack Developer","required_skills":["Sql","ReactJS","nodejs","JS"],"preferred_skills":["Docker "],"created_at":"2026-02-26T13:49:08Z"}
+{"job_id":"J028","title":"Senior Data Scientist","required_skills":["Pandas","ML","postgres","python"],"preferred_skills":["Scikit Learn","nlp"],"created_at":"2026-05-17T01:29:03Z"}
+{"job_id":"J029","title":"Junior Frontend Developer","required_skills":["react","js "],"preferred_skills":["TypeScript"],"created_at":"2026-01-06T02:52:09Z"}
+{"job_id":"J030","title":"Senior NLP Engineer","required_skills":["python ","NLP"],"preferred_skills":["PyTorch","Docker ","fastapi"],"created_at":"2026-03-28T01:16:38Z"}
+{"job_id":"J031","title":"Junior Full Stack Developer","required_skills":["js ","MySQL","NodeJS"],"preferred_skills":["git","Docker ","Amazon Web Services"],"created_at":"2026-03-30T15:38:47Z"}
+{"job_id":"J032","title":"Systems Engineer","required_skills":["linux","GitHub","cpp"],"preferred_skills":["docker"],"created_at":"2026-01-31T05:41:46Z"}
+{"job_id":"J033","title":"Junior Data Scientist","required_skills":["machine learning ","MySQL","pandas"],"preferred_skills":["NLP","SciKit-Learn"],"created_at":"2026-02-26T21:07:05Z"}
+{"job_id":"J034","title":"Junior Systems Engineer","required_skills":["git ","linux"],"preferred_skills":["Docker"],"created_at":"2026-02-01T16:53:27Z"}
+{"job_id":"J035","title":"NLP Engineer","required_skills":["nlp","Python3"],"preferred_skills":["Docker ","Torch"],"created_at":"2026-02-22T18:58:59Z"}
+{"job_id":"J036","title":"Senior Data Scientist","required_skills":["SQL","py","pandas","machine learning "],"preferred_skills":["DL"],"created_at":"2026-05-17T00:26:20Z"}
+{"job_id":"J037","title":"Systems Engineer","required_skills":["Ubuntu","C++"],"preferred_skills":["python"],"created_at":"2026-01-20T20:37:44Z"}
+{"job_id":"J038","title":"Data Scientist","required_skills":["sql","Pandas","PYTHON"],"preferred_skills":["sklearn"],"created_at":"2026-03-08T09:25:45Z"}
+{"job_id":"J039","title":"NLP Engineer","required_skills":["NLP","DL","PYTHON"],"preferred_skills":["PyTorch","Docker "],"created_at":"2026-04-02T07:02:34Z"}
+{"job_id":"J040","title":"Junior Full Stack Developer","required_skills":["MySQL","JavaScript","ReactJS","Node"],"preferred_skills":["git ","TS","aws","Docker"],"created_at":"2026-05-03T04:07:04Z"}
+{"job_id":"J041","title":"Senior Backend Engineer","required_skills":["REST","SQL","git"],"preferred_skills":["django","docker"],"created_at":"2026-01-03T22:13:14Z"}
+{"job_id":"J042","title":"Full Stack Developer","required_skills":["postgres","js ","ReactJS"],"preferred_skills":["GitHub"],"created_at":"2026-05-30T16:10:27Z"}
+{"job_id":"J043","title":"Junior Frontend Developer","required_skills":["React","JS"],"preferred_skills":["REST","node.js ","TypeScript"],"created_at":"2026-01-25T10:23:54Z"}
+{"job_id":"J044","title":"Junior DevOps Engineer","required_skills":["K8S","Docker","linux","Amazon Web Services"],"preferred_skills":["git ","Python3"],"created_at":"2026-02-27T05:28:10Z"}
+{"job_id":"J045","title":"Senior Java Developer","required_skills":["java","git","SQL"],"preferred_skills":["Ubuntu","Docker"],"created_at":"2026-03-29T06:16:55Z"}
+{"job_id":"J046","title":"Data Scientist","required_skills":["Sql","Python3","ML","pandas"],"preferred_skills":["nlp"],"created_at":"2026-01-13T07:11:38Z"}
+{"job_id":"J047","title":"Java Developer","required_skills":["git ","postgres"],"preferred_skills":["RESTful APIs","Docker","Linux"],"created_at":"2026-04-12T14:17:28Z"}
+{"job_id":"J048","title":"Junior Frontend Developer","required_skills":["Javascript","git"],"preferred_skills":["TypeScript"],"created_at":"2026-01-07T04:16:43Z"}
+{"job_id":"J049","title":"Senior Systems Engineer","required_skills":["git","Ubuntu","c++"],"preferred_skills":["Docker"],"created_at":"2026-01-03T12:59:08Z"}
+{"job_id":"J050","title":"Senior Data Analyst","required_skills":["postgres","Excel","Python3"],"preferred_skills":["PowerBI","pandas "],"created_at":"2026-01-08T21:27:26Z"}
+{"job_id":"J051","title":"Frontend Developer","required_skills":["javascript","git "],"preferred_skills":["REST"],"created_at":"2026-02-07T12:00:06Z"}
+{"job_id":"J052","title":"Senior Java Developer","required_skills":["GitHub","JAVA"],"preferred_skills":["linux","Docker ","rest api"],"created_at":"2026-01-21T05:09:08Z"}
+{"job_id":"J053","title":"Junior Full Stack Developer","required_skills":["React.js","MySQL","Javascript","nodejs"],"preferred_skills":["Amazon Web Services","git","Docker "],"created_at":"2026-04-16T22:48:09Z"}
+{"job_id":"J054","title":"Data Analyst","required_skills":["MS Excel","Python3","SQL"],"preferred_skills":["pandas ","Power BI"],"created_at":"2026-02-28T14:41:02Z"}
+{"job_id":"J055","title":"Backend Engineer","required_skills":["MySQL","GitHub","python"],"preferred_skills":["FastAPI","docker","django"],"created_at":"2026-04-24T01:02:32Z"}
+{"job_id":"J056","title":"Junior Data Analyst","required_skills":["excel","Sql","PYTHON"],"preferred_skills":["Pandas"],"created_at":"2026-04-05T19:31:58Z"}
+{"job_id":"J057","title":"Junior Systems Engineer","required_skills":["cpp","linux","git "],"preferred_skills":["Docker"],"created_at":"2026-05-30T14:16:40Z"}
+{"job_id":"J058","title":"Senior Data Analyst","required_skills":["Python3","Excel"],"preferred_skills":["PowerBI"],"created_at":"2026-04-15T20:15:17Z"}
+{"job_id":"J059","title":"Junior Systems Engineer","required_skills":["git ","c++","Ubuntu"],"preferred_skills":["Docker "],"created_at":"2026-01-18T11:49:01Z"}
+{"job_id":"J060","title":"Data Analyst","required_skills":["excel","postgres","Python"],"preferred_skills":["pandas ","PowerBI"],"created_at":"2026-02-20T23:36:31Z"}
