@@ -37,8 +37,7 @@ seed=42 -> .../resume-matcher-ai/data/synthetic
   applications   1200 rows  sha256=bf79c09b0b71bc0c
 
 $ python -m pytest -q
-..................                                                       [100%]
-18 passed in 0.3s
+61 passed in 0.3s
 ```
 
 If your hashes match these, your machine reproduces the dataset exactly. `test_seed_42_matches_golden_hashes_across_machines` checks this automatically. Output was verified identical on Python 3.10, 3.11, 3.12 and 3.13.
@@ -71,12 +70,26 @@ Sample rows:
 - JSONL is written with fixed key order, ASCII only and `\n` line endings.
 - CI regenerates the data and `cmp`s it against the committed files.
 
+## Skill normalizer (Week 2)
+
+`extract_skills` finds skills in free text and maps each spelling to one canonical ID from `data/taxonomy.json`.
+
+```python
+from matcher.taxonomy import extract_skills
+
+extract_skills("NodeJS, Vue 3, C++, sklearn")
+# {'canonical_skills': ['cpp', 'nodejs', 'scikit-learn', 'vue'],
+#  'matched_aliases': ['NodeJS', 'Vue', 'C++', 'sklearn']}
+```
+
+Token lookarounds keep `Go` out of `Google`. Names that are also English words (`go`, `react`, `excel`) must appear in a skill context.
+
 ## Layout
 
 ```
 src/matcher/
   data_gen.py   # Week 1 - seeded generator (this PR)
-  taxonomy/     # Week 2 - skill normalizer
+  taxonomy/     # Week 2 - skill normalizer (reads data/taxonomy.json)
   ranking/      # Week 3 - hybrid matcher
   safety/       # Week 4 - fairness & prompt guardrails
   api/          # Week 3 - FastAPI routes
