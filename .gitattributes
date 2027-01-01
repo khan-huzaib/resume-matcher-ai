@@ -1,0 +1,4 @@
+# Keep LF line endings on every OS so generated files stay byte-identical
+# (stops Git on Windows from converting the committed JSONL to CRLF).
+* text=auto eol=lf
+*.jsonl -text
